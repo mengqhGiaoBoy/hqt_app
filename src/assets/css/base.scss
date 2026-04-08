@@ -1,0 +1,333 @@
+// 基础布局文件
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+._btn_css,
+._btn_no_css,
+._btn_dis_css,
+._btn_up_css {
+  height: 28px;
+  line-height: 16px;
+  display: inline-block;
+  padding: 5px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 2px;
+  margin: 0 10px;
+}
+
+._btn_css {
+  color: #ffffff !important;
+  border: 1px solid #336feb;
+  background-color: #336feb;
+}
+
+._btn_css:hover {
+  background-color: #2762d5;
+}
+
+._btn_up_css {
+  color: #ffffff !important;
+  border: 1px solid #336feb;
+  background-color: #162648;
+}
+
+._btn_up_css:hover {
+  background-color: #336feb;
+}
+
+._btn_no_css {
+  color: #ffffff;
+  border: 1px solid #5f5f66;
+}
+
+._btn_no_css:hover {
+  border-color: #336feb;
+}
+
+._btn_dis_css {
+  cursor: no-drop;
+  background-color: #2a2a2e;
+  border: 1px solid #2a2a2e;
+}
+
+a {
+  text-decoration:none;
+  color: #3273F4;
+  cursor: pointer;
+}
+
+em,
+i {
+  font-style: normal;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+html {
+  //谷歌浏览器默认font-size大小是16px , 可以设置最小的fant-size 12px
+  font-size: 625%; //===10px
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  // min-width: 1300px;
+}
+
+body {
+  margin: auto;
+  font-family: "Microsoft YaHei", "Arial", "微软雅黑";
+  -webkit-overflow-scrolling: touch;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 0.12rem;
+  color: balck;
+  overflow-x: auto;
+}
+
+#app {
+  position: relative;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.f-porel {
+  position: relative;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  margin: 0;
+}
+
+input,
+button {
+  appearance: none;
+  outline: none;
+  border: 1px solid transparent;
+}
+
+button {
+  cursor: pointer;
+  outline: none;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+/*公共基础*/
+.f-left {
+  text-align: left !important;
+}
+
+.f-right {
+  text-align: right;
+}
+
+.f-center {
+  text-align: center;
+}
+
+.f-scroll-lt {
+  overflow-y: scroll;
+}
+
+.f-flowHid {
+  overflow: hidden;
+}
+
+.f-fs-12 {
+  font-size: 0.12rem;
+}
+
+.f-fs-14 {
+  font-size: 0.14rem;
+}
+
+.f-fs-16 {
+  font-size: 0.16rem;
+}
+
+.f-fs-18 {
+  font-size: 0.18rem;
+}
+
+.f-fs-20 {
+  font-size: 0.2rem;
+}
+
+.f-fs-24 {
+  font-size: 0.24rem;
+}
+
+.f-fs-32 {
+  font-size: 0.32rem;
+}
+
+.f-wb {
+  font-weight: bold;
+}
+
+.f-nwb {
+  font-weight: 400;
+}
+
+.f-tdl {
+  text-decoration: line-through;
+}
+
+.f-tdu {
+  text-decoration: underline;
+}
+
+/*平分*/
+.f-flex-row {
+  display: flex;
+
+  >.row {
+    flex: 1;
+  }
+
+  >.auto {
+    flex: 1;
+  }
+}
+
+.f-flex-row.mid {
+  align-items: center;
+}
+
+.f-flex-row.center {
+  justify-content: center;
+}
+
+.f-flex-row.around {
+  justify-content: space-around;
+}
+
+.f-flex-row.between {
+  justify-content: space-between;
+}
+
+.f-flex-row.wrap {
+  flex-wrap: wrap;
+
+  >.row {
+    width: 50%;
+    padding: 0.1rem 0;
+  }
+}
+
+/*左固定，右自适应*/
+.f-flex-lr {
+  display: flex;
+  align-items: center;
+
+  >.lt {
+    display: inline-block;
+    width: 0.8rem;
+    text-align: right;
+  }
+
+  >.rt {
+    flex: 1;
+  }
+}
+
+.g-flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.g-flex-jut {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.g-flex-ct {
+  display: flex;
+  align-items: center;
+}
+
+.f-flex-ct {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-flex-around {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.f-flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.f-flex-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.f-flex-end {
+  display: flex;
+  align-items: flex-end;
+}
+
+/*----遮罩----*/
+.f-mask {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 200;
+  opacity: 0.1;
+}
+
+// 自动换行
+.word-w-b {
+  word-wrap: break-word;
+  word-break: normal;
+}
+
+.ellipsis {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  word-break: break-all;
+}
+
+.w100 {
+  width: 100%
+}
+
+.f-html {
+  background: #FFFFFF;
+  padding: 15px 12px 60px 12px;
+  img {
+    width: 100% !important;
+    height: auto !important;
+  }
+}

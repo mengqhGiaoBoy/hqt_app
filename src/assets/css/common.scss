@@ -1,0 +1,222 @@
+:root {
+    --primary-color: #3967D9;
+    --info-color: #BBBEC3;
+}
+
+.f-primary-bg {
+    background-color: var(--primary-color);
+}
+
+.f-primary-bg:active {
+    background-color: var(--primary-color);
+    opacity: 0.8;
+}
+
+.f-info-bg {
+    background-color: var(--info-color);
+}
+
+.f-info-bg:active {
+    background-color: var(--info-color);
+    opacity: 0.8;
+}
+
+.f-mt-05 {
+    margin-top: 05px;
+}
+.f-mt-10 {
+    margin-top: 10px;
+}
+.f-mt-15 {
+    margin-top: 15px;
+}
+.f-mt-20 {
+    margin-top: 20px;
+}
+.f-mt-30 {
+    margin-top: 30px;
+}
+
+.f-ml-05 {
+    margin-left: 05px;
+}
+.f-ml-10 {
+    margin-left: 10px;
+}
+.f-ml-15 {
+    margin-left: 15px;
+}
+.f-ml-20 {
+    margin-left: 20px;
+}
+.f-ml-30 {
+    margin-left: 30px;
+}
+
+
+.f-mr-05 {
+    margin-right: 05px;
+}
+.f-mr-10 {
+    margin-right: 10px;
+}
+.f-mr-15 {
+    margin-right: 15px;
+}
+.f-mr-20 {
+    margin-right: 20px;
+}
+.f-mr-30 {
+    margin-right: 30px;
+}
+
+
+.f-mb-05 {
+    margin-bottom: 05px;
+}
+.f-mb-10 {
+    margin-bottom: 10px;
+}
+.f-mb-15 {
+    margin-bottom: 15px;
+}
+.f-mb-20 {
+    margin-bottom: 20px;
+}
+.f-mb-30 {
+    margin-bottom: 30px;
+}
+
+.f-pt-05 {
+    padding-top: 05px;
+}
+.f-pt-10 {
+    padding-top: 10px;
+}
+.f-pt-15 {
+    padding-top: 15px;
+}
+.f-pt-20 {
+    padding-top: 20px;
+}
+.f-pt-30 {
+    padding-top: 30px;
+}
+
+.f-pl-05 {
+    padding-left: 05px;
+}
+.f-pl-10 {
+    padding-left: 10px;
+}
+.f-pl-15 {
+    padding-left: 15px;
+}
+.f-pl-20 {
+    padding-left: 20px;
+}
+.f-pl-30 {
+    padding-left: 30px;
+}
+
+.f-pr-05 {
+    padding-right: 05px;
+}
+.f-pr-10 {
+    padding-right: 10px;
+}
+.f-pr-15 {
+    padding-right: 15px;
+}
+.f-pr-20 {
+    padding-right: 20px;
+}
+.f-pr-30 {
+    padding-right: 30px;
+}
+
+.f-pb-05 {
+    padding-bottom: 05px;
+}
+.f-pb-10 {
+    padding-bottom: 10px;
+}
+.f-pb-15 {
+    padding-bottom: 15px;
+}
+.f-pb-20 {
+    padding-bottom: 20px;
+}
+.f-pb-30 {
+    padding-bottom: 30px;
+}
+
+.f-fs-10 {
+    font-size: 10px;
+}
+.f-fs-12 {
+    font-size: 12px;
+}
+.f-fs-14 {
+    font-size: 14px;
+}
+.f-fs-16 {
+    font-size: 16px;
+}
+
+
+.f-popup-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 18px;
+    text-align: center;
+    border-bottom: 1px solid #ababab;
+    padding-bottom: 10px;
+}
+.f-popup-btn {
+    margin: 20px 0;
+    padding: 0 30px;
+}
+
+.f-nav-bar {
+    padding-top: 27px !important;
+}
+
+.f-nav-bar-ios {
+    padding-top: 47px !important;
+}
+
+.f-return-img {
+    position: fixed;
+    width: 32px !important;
+    top: 43px;
+    left: 13px;
+    z-index: 1;
+}
+
+.f-nav {
+    background: #ffffff;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding: 40px 12px 14px 16px;
+
+    .f-left {
+        font-weight: 500;
+        font-size: 20px;
+        color: #135dfa;
+    }
+
+    .f-right {
+        font-weight: 400;
+        font-size: 12px;
+        color: #424242;
+        display: flex;
+        align-items: center;
+
+        img {
+            width: 16px;
+            margin-right: 5px;
+        }
+    }
+}
